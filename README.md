@@ -8,7 +8,7 @@ handle downloads, page dialogs, in-page find and site-change notifications.
 - Author: 折田悠希 / Yuki_Orita
 - License: MIT
 - Android build: https://github.com/oriyu90/half-browser
-- Project site: https://studio-rizi.pages.dev/projects/half-browser/
+- Project site: https://yukiorita.pages.dev/projects/half-browser/
 
 ## What it does
 
